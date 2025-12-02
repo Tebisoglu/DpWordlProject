@@ -1,7 +1,5 @@
 ﻿using Business;
 using Dto;
-using Entity;
-using IBusiness;
 using Microsoft.AspNetCore.Mvc;
 
 namespace VistorEntranceApi.Controllers
