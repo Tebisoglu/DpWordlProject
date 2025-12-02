@@ -1,0 +1,6 @@
+@VisitorEnteranceApi_HostAddress = http://localhost:5199
+
+GET {{VisitorEnteranceApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

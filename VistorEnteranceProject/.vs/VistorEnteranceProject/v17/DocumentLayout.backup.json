@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC09A674-CE65-F38A-9A3D-59CF1F544747}|D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\visitorentranceui\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{AC09A674-CE65-F38A-9A3D-59CF1F544747}|D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI|solutionrelative:visitorentranceui\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABEC616-B67C-4DE1-97FB-0B6151A5B15D}|DTO\\Dto.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\dto\\visitorentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ABEC616-B67C-4DE1-97FB-0B6151A5B15D}|DTO\\Dto.csproj|solutionrelative:dto\\visitorentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\business\\visitorentrybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|solutionrelative:business\\visitorentrybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\vistorentranceapi_v2\\controllers\\visitorentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|solutionrelative:vistorentranceapi_v2\\controllers\\visitorentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\business\\mapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|solutionrelative:business\\mapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\business\\interfaces\\ivisitorentrybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|solutionrelative:business\\interfaces\\ivisitorentrybus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D74FED-1D89-41A5-BBF9-D569A3F56199}|Repository\\Repository.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\repository\\visitorentryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D74FED-1D89-41A5-BBF9-D569A3F56199}|Repository\\Repository.csproj|solutionrelative:repository\\visitorentryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\vistorentranceapi_v2\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|solutionrelative:vistorentranceapi_v2\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\vistorentranceapi_v2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|solutionrelative:vistorentranceapi_v2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\business\\teambus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE34761C-D076-4CED-9A7A-A9CB01F0EE4E}|Business\\Business.csproj|solutionrelative:business\\teambus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ABEC616-B67C-4DE1-97FB-0B6151A5B15D}|DTO\\Dto.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\dto\\teamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ABEC616-B67C-4DE1-97FB-0B6151A5B15D}|DTO\\Dto.csproj|solutionrelative:dto\\teamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC09A674-CE65-F38A-9A3D-59CF1F544747}|D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\visitorentranceui\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC09A674-CE65-F38A-9A3D-59CF1F544747}|D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI|solutionrelative:visitorentranceui\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}|VisitorEnteranceApi\\VisitorEnteranceApi.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\visitorenteranceapi\\controllers\\visitorentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}|VisitorEnteranceApi\\VisitorEnteranceApi.csproj|solutionrelative:visitorenteranceapi\\controllers\\visitorentrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\vistorentranceapi_v2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|solutionrelative:vistorentranceapi_v2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|d:\\\u00F6zcan\\projects\\dpworld\\vistorenteranceproject\\vistorentranceapi_v2\\vistorentranceapi_v2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3151F84D-EE67-40C5-B779-4200A33056F0}|VistorEntranceApi_v2\\VistorEntranceApi_v2.csproj|solutionrelative:vistorentranceapi_v2\\vistorentranceapi_v2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Program.cs",
+              "RelativeDocumentMoniker": "VistorEntranceApi_v2\\Program.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Program.cs",
+              "RelativeToolTip": "VistorEntranceApi_v2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:22:57.806Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI\\src\\App.jsx",
+              "RelativeDocumentMoniker": "VisitorEntranceUI\\src\\App.jsx",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI\\src\\App.jsx",
+              "RelativeToolTip": "VisitorEntranceUI\\src\\App.jsx",
+              "ViewState": "AgIAAPoBAAAAAAAAAADwvxMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-30T20:48:23.537Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\Mapper\\Mapper.cs",
+              "RelativeDocumentMoniker": "Business\\Mapper\\Mapper.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\Mapper\\Mapper.cs",
+              "RelativeToolTip": "Business\\Mapper\\Mapper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAewBgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:14:47.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisitorEntryBus.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\VisitorEntryBus.cs",
+              "RelativeDocumentMoniker": "Business\\VisitorEntryBus.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\VisitorEntryBus.cs",
+              "RelativeToolTip": "Business\\VisitorEntryBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:14:34.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VisitorEntryRepository.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Repository\\VisitorEntryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\VisitorEntryRepository.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Repository\\VisitorEntryRepository.cs",
+              "RelativeToolTip": "Repository\\VisitorEntryRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:12:42.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VisitorEntryDto.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\VisitorEntryDto.cs",
+              "RelativeDocumentMoniker": "DTO\\VisitorEntryDto.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\VisitorEntryDto.cs",
+              "RelativeToolTip": "DTO\\VisitorEntryDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAEBAwB0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:13:09.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TeamDto.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\TeamDto.cs",
+              "RelativeDocumentMoniker": "DTO\\TeamDto.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\TeamDto.cs",
+              "RelativeToolTip": "DTO\\TeamDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:19:54.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VisitorEntryController.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Controllers\\VisitorEntryController.cs",
+              "RelativeDocumentMoniker": "VistorEntranceApi_v2\\Controllers\\VisitorEntryController.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Controllers\\VisitorEntryController.cs",
+              "RelativeToolTip": "VistorEntranceApi_v2\\Controllers\\VisitorEntryController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAxwCAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:42:59.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IVisitorEntryBus.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\Interfaces\\IVisitorEntryBus.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\IVisitorEntryBus.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\Interfaces\\IVisitorEntryBus.cs",
+              "RelativeToolTip": "Business\\Interfaces\\IVisitorEntryBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:18:16.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeamBus.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\TeamBus.cs",
+              "RelativeDocumentMoniker": "Business\\TeamBus.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\TeamBus.cs",
+              "RelativeToolTip": "Business\\TeamBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:20:18.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "VistorEntranceApi_v2\\Controllers\\TeamController.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "VistorEntranceApi_v2\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:17:48.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI\\index.html",
+              "RelativeDocumentMoniker": "VisitorEntranceUI\\index.html",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceUI\\index.html",
+              "RelativeToolTip": "VisitorEntranceUI\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-30T20:35:33.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\appsettings.json",
+              "RelativeDocumentMoniker": "VistorEntranceApi_v2\\appsettings.json",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\appsettings.json",
+              "RelativeToolTip": "VistorEntranceApi_v2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-30T19:38:56.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VisitorEntryController.cs",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEnteranceApi\\Controllers\\VisitorEntryController.cs",
+              "RelativeDocumentMoniker": "VisitorEnteranceApi\\Controllers\\VisitorEntryController.cs",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEnteranceApi\\Controllers\\VisitorEntryController.cs",
+              "RelativeToolTip": "VisitorEnteranceApi\\Controllers\\VisitorEntryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:38:52.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VistorEntranceApi_v2.http",
+              "DocumentMoniker": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\VistorEntranceApi_v2.http",
+              "RelativeDocumentMoniker": "VistorEntranceApi_v2\\VistorEntranceApi_v2.http",
+              "ToolTip": "D:\\\u00D6zcan\\Projects\\DPWorld\\VistorEnteranceProject\\VistorEntranceApi_v2\\VistorEntranceApi_v2.http",
+              "RelativeToolTip": "VistorEntranceApi_v2\\VistorEntranceApi_v2.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-30T19:22:54.627Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

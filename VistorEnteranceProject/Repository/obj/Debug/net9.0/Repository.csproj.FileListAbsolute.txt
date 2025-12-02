@@ -1,0 +1,17 @@
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Repository.deps.json
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Repository.runtimeconfig.json
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Repository.dll
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Repository.pdb
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Entity.dll
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\bin\Debug\net9.0\Entity.pdb
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.csproj.AssemblyReference.cache
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.AssemblyInfo.cs
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.csproj.Up2Date
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.dll
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\refint\Repository.dll
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.pdb
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\Repository.genruntimeconfig.cache
+D:\Özcan\Projects\DPWorld\VistorEnteranceProject\Repository\obj\Debug\net9.0\ref\Repository.dll
