@@ -16,7 +16,7 @@
     ]
   },
   {
-    "ContainingType": "VistorEntranceApi_v2.Controllers.TeamController",
+    "ContainingType": "VistorEntranceApi.Controllers.TeamController",
     "Method": "GetAllTeams",
     "RelativePath": "api/Team/all",
     "HttpMethod": "GET",
@@ -45,7 +45,7 @@
     ]
   },
   {
-    "ContainingType": "VistorEntranceApi_v2.ControllersS.VisitorEntryController",
+    "ContainingType": "VistorEntranceApi.ControllersS.VisitorEntryController",
     "Method": "CheckIn",
     "RelativePath": "api/VisitorEntry/checkin",
     "HttpMethod": "POST",
@@ -85,7 +85,7 @@
     ]
   },
   {
-    "ContainingType": "VistorEntranceApi_v2.ControllersS.VisitorEntryController",
+    "ContainingType": "VistorEntranceApi.ControllersS.VisitorEntryController",
     "Method": "GetCheckInSummary",
     "RelativePath": "api/VisitorEntry/summary/{id}",
     "HttpMethod": "GET",

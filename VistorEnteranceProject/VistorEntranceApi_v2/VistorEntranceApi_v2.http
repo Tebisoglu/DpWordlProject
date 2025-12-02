@@ -1,4 +1,4 @@
-@VistorEntranceApi_v2_HostAddress = http://localhost:5228
+@VistorEntranceApi_HostAddress = http://localhost:5228
 
 GET {{VistorEntranceApi_v2_HostAddress}}/weatherforecast/
 Accept: application/json

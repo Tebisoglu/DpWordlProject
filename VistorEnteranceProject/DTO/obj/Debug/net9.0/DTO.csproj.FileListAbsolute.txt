@@ -9,3 +9,15 @@ D:\Özcan\Projects\DPWorld\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.dll
 D:\Özcan\Projects\DPWorld\VistorEnteranceProject\DTO\obj\Debug\net9.0\refint\Dto.dll
 D:\Özcan\Projects\DPWorld\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.pdb
 D:\Özcan\Projects\DPWorld\VistorEnteranceProject\DTO\obj\Debug\net9.0\ref\Dto.dll
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\bin\Debug\net9.0\Dto.deps.json
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\bin\Debug\net9.0\Dto.dll
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\bin\Debug\net9.0\Dto.pdb
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.GeneratedMSBuildEditorConfig.editorconfig
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.AssemblyInfoInputs.cache
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.AssemblyInfo.cs
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.csproj.CoreCompileInputs.cache
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.sourcelink.json
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.dll
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\refint\Dto.dll
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\Dto.pdb
+D:\Özcan\Projects\DPWorld\DpWordlProject\VistorEnteranceProject\DTO\obj\Debug\net9.0\ref\Dto.dll

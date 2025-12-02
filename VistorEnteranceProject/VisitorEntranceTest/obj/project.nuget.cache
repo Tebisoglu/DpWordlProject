@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "YCBb+FdKC2U=",
+  "dgSpecHash": "jYz4EsOCVL0=",
   "success": true,
-  "projectFilePath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\VisitorEntranceTest\\VisitorEntranceTest.csproj",
+  "projectFilePath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\VisitorEntranceTest\\VisitorEntranceTest.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lenovo\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\Lenovo\\.nuget\\packages\\coverlet.collector\\6.0.2\\coverlet.collector.6.0.2.nupkg.sha512",

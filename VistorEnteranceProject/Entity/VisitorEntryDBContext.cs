@@ -15,8 +15,8 @@ namespace Entity
         }
         
         public DbSet<VisitorEntryEntity> VisitorEntryEntities { get; set; }
-        //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        // => optionsBuilder.UseNpgsql(@"Host=localhost;Port=5432;Database=VisitorEntranceDB;Username=postgres;Password=123456");
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+         => optionsBuilder.UseNpgsql(@"Host=localhost;Port=5432;Database=VisitorEntranceDB;Username=postgres;Password=123456");
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

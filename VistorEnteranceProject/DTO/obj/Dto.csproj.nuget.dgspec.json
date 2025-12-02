@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\Dto.csproj": {}
+    "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\DTO\\Dto.csproj": {}
   },
   "projects": {
-    "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\Dto.csproj": {
+    "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\DTO\\Dto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\Dto.csproj",
+        "projectUniqueName": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\DTO\\Dto.csproj",
         "projectName": "Dto",
-        "projectPath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\Dto.csproj",
+        "projectPath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\DTO\\Dto.csproj",
         "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-        "outputPath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\DTO\\obj\\",
+        "outputPath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\DTO\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

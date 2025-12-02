@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36511.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisitorEnteranceApi", "VisitorEnteranceApi\VisitorEnteranceApi.csproj", "{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository", "Repository\Repository.csproj", "{09D74FED-1D89-41A5-BBF9-D569A3F56199}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{07FC2D2F-D3EE-490D-BC53-D55D4FE4296F}"
@@ -25,7 +23,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{C1D9B13C-1
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisitorEntranceTest", "VisitorEntranceTest\VisitorEntranceTest.csproj", "{0DF87E9C-086F-4D9E-A998-C6150EF32F16}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VistorEntranceApi_v2", "VistorEntranceApi_v2\VistorEntranceApi_v2.csproj", "{3151F84D-EE67-40C5-B779-4200A33056F0}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VistorEntranceApi", "VistorEntranceApi_v2\VistorEntranceApi.csproj", "{3151F84D-EE67-40C5-B779-4200A33056F0}"
 EndProject
 Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "VisitorEntranceUI", "VisitorEntranceUI\", "{AC09A674-CE65-F38A-9A3D-59CF1F544747}"
 	ProjectSection(WebsiteProperties) = preProject
@@ -54,10 +52,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4}.Release|Any CPU.Build.0 = Release|Any CPU
 		{09D74FED-1D89-41A5-BBF9-D569A3F56199}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{09D74FED-1D89-41A5-BBF9-D569A3F56199}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{09D74FED-1D89-41A5-BBF9-D569A3F56199}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -91,7 +85,6 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{3B2A34F7-39EE-44C8-BCC2-CFEAB8D3B5D4} = {07FC2D2F-D3EE-490D-BC53-D55D4FE4296F}
 		{09D74FED-1D89-41A5-BBF9-D569A3F56199} = {61CB1A91-6CC7-4832-8BD6-4AC1DAC5F374}
 		{6EF05753-7479-4E59-B6CE-A570AC697C7E} = {BF735B8B-91CB-43F6-9559-E6AF0F79D611}
 		{3ABEC616-B67C-4DE1-97FB-0B6151A5B15D} = {BF735B8B-91CB-43F6-9559-E6AF0F79D611}

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "j7iOn/OYAn8=",
+  "dgSpecHash": "DXDaLvcpUvY=",
   "success": true,
-  "projectFilePath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Business\\Business.csproj",
+  "projectFilePath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Business\\Business.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.0\\microsoft.entityframeworkcore.9.0.0.nupkg.sha512",
     "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.0\\microsoft.entityframeworkcore.abstractions.9.0.0.nupkg.sha512",

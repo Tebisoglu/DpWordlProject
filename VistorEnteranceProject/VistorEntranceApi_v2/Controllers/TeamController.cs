@@ -4,7 +4,7 @@ using Entity;
 using IBusiness;
 using Microsoft.AspNetCore.Mvc;
 
-namespace VistorEntranceApi_v2.Controllers
+namespace VistorEntranceApi.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

@@ -2839,11 +2839,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Repository\\Repository.csproj",
+      "projectUniqueName": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Repository\\Repository.csproj",
       "projectName": "Repository",
-      "projectPath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Repository\\Repository.csproj",
+      "projectPath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Repository\\Repository.csproj",
       "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-      "outputPath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Repository\\obj\\",
+      "outputPath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Repository\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2865,8 +2865,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Entity\\Entity.csproj": {
-              "projectPath": "D:\\Özcan\\Projects\\DPWorld\\VistorEnteranceProject\\Entity\\Entity.csproj"
+            "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Entity\\Entity.csproj": {
+              "projectPath": "D:\\Özcan\\Projects\\DPWorld\\DpWordlProject\\VistorEnteranceProject\\Entity\\Entity.csproj"
             }
           }
         }
